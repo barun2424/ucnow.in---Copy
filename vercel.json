@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api.php",
+      "destination": "https://ucnow.in/api.php"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://ucnow.in/api/:path*"
+    },
+    {
+      "source": "/((?!api.php|api/).*)",
+      "destination": "/public_html/$1"
+    }
+  ]
+}
